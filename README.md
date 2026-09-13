@@ -15,18 +15,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=FULL+STACK+DEVELOPER;AI+INTEGRATION+ENTHUSIAST;WEB+%26+MOBILE+DEVELOPER;BUILDING+SCALABLE+SYSTEMS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=HELLO+THERE;𓇼+𓆉+𓆝+𓆡+𓇼;" alt="Typing SVG" />
 </p>
-
----
-
-### ❯ Engineering Profile
-
-Building at the intersection of **Full Stack Development**, **AI Integration**, and **Automation**.
-
-I design and develop scalable web and mobile applications with a strong focus on intuitive user experiences, secure backend systems, real-time functionality, and AI-powered workflows.
-
-Currently pursuing a **B.Tech in Computer Science at VIT Bhopal University**, while gaining hands-on industry experience building production-oriented software and automation systems.
 
 ---
 
