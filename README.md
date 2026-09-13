@@ -2,20 +2,9 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=200&section=header&text=Nancy%20Sharma&fontSize=70&animation=fadeIn&fontAlignY=35" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/reachnancy/">
-    <img src="https://img.shields.io/badge/-LinkedIn-black?style=for-the-badge&logo=linkedin&color=0A66C2" />
-  </a>
-  <a href="mailto:[reachnancysharma@gmail.com](mailto:reachnancysharma@gmail.com)">
-    <img src="https://img.shields.io/badge/-Email-black?style=for-the-badge&logo=gmail&color=EA4335" />
-  </a>
-  <a href="https://github.com/OoONANCY">
-    <img src="https://img.shields.io/badge/-GitHub-black?style=for-the-badge&logo=github&color=181717" />
-  </a>
-</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=HELLO+THERE;𓇼+𓆉+𓆝+𓆡+𓇼;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=520&lines=HELLO+THERE;𓇼;" alt="Typing SVG" />
 </p>
 
 ---
@@ -66,7 +55,7 @@
 </p>
 
 <p align="center">
-  <i>Always building. Always learning. 🚀</i>
+  <i>Always learning.</i>
 </p>
 
 <p align="center">
